@@ -1,4 +1,4 @@
-[10:26 pm, 27/12/2026] Ansh Dwivedi: * {
+ * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -132,42 +132,8 @@ nav a:hover {
     background-color: #20a5ad;
 }
 
-.projects, .contact {
-    padding: 20px;
-    margin: 20px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-}
 
-.projects h2, .contact h2 {
-    color: #194b78;
-    margin-bottom: 10px;
-}
 
-footer {
-    background-color: #12385e;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    border-radius: 8px;
-}
 
-@media (max-width: 600px) {
-    .container {
-        width: 95%;
-    }
+    
 
-    .profile {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    nav {
-        text-align: center;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 7px;
-    }
-}
